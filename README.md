@@ -2,19 +2,23 @@
 
 This is a simple React application that displays user profiles fetched from a public API. It allows you to view, edit, and delete user information.
 
+## livelink:
+
+    -samplyfi-softech-assignment-2-black.vercel.app
+
 ## Features
 
-*   View a list of users.
-*   View detailed information for a specific user.
-*   Edit user information.
-*   Delete a user.
-*   Responsive design for mobile and desktop.
+- View a list of users.
+- View detailed information for a specific user.
+- Edit user information.
+- Delete a user.
+- Responsive design for mobile and desktop.
 
 ## Technologies Used
 
-*   React
-*   Ant Design
-*   React Router
+- React
+- Ant Design
+- React Router
 
 ## Installation
 
